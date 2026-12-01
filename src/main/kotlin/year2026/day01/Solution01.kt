@@ -1,4 +1,4 @@
-package de.bergenholtz.year2025.day01
+package year2026.day01
 
 class Solution2026Day01 {
 

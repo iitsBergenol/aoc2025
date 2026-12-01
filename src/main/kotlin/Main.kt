@@ -1,6 +1,6 @@
 package de.bergenholtz
 
-import de.bergenholtz.year2025.day01.Solution2026Day01
+import year2026.day01.Solution2026Day01
 import org.example.utils.Utils.Companion.readInput
 import org.example.utils.measureMeanRuntime
 
