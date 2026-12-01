@@ -17,4 +17,11 @@ fun main() {
     }.also { println("Day 01 first part runtime is ${it.first}, solution is ${it.second}") }
 
 
+    measureMeanRuntime(1, 0) {
+        val s01 = Solution2026Day01()
+        s01.solveSecond(input01)
+
+    }.also { println("Day 01 second part runtime is ${it.first}, solution is ${it.second}") }
+
+
 }
