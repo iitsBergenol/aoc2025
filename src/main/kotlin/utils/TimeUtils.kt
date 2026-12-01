@@ -1,6 +1,6 @@
 package org.example.utils
 
-import jdk.jfr.internal.EventWriterKey.block
+
 import kotlin.time.Duration
 import kotlin.time.measureTimedValue
 
