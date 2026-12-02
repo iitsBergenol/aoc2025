@@ -1,12 +1,18 @@
 package year2026.day02
 
 class Solution02 {
-    val pattern= "roygbv"
+    val pattern = "roygbv"
 
     fun solveFirst(input: List<String>, output: Boolean = false): Int {
         val way = input.first()
 
+        var length = 0;
+        val currentWaypoint = 'r'
+        way.forEach { nextChar ->
+            length += stepsToNext(currentWaypoint, nextChar)
+        }
 
+        return length
 
     }
 
